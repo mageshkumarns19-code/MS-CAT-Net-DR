@@ -1,0 +1,13 @@
+{
+  "test_accuracy": 0.6502,
+  "test_kappa": 0.8152,
+  "Accuracy": 0.6502,
+  "Sensitivity": 0.6028,
+  "Specificity": 0.9208,
+  "AUC-ROC": 0.9011,
+  "F1-macro": 0.477,
+  "QWK": 0.8152,
+  "Lesion-aware F1": 0.4072,
+  "Cross-task Consistency": 0.9854,
+  "SW-IoU": 0.2908
+}
